@@ -54,3 +54,9 @@ As capturas de ecrã da configuração e dos testes encontram-se na pasta [`evid
 ## Objetivo de aprendizagem
 
 Demonstrar conhecimentos práticos de administração Salesforce, configuração de processos de suporte e validação de automações.
+
+## Documentação do projeto
+
+- [Arquitetura do projeto](docs/arquitetura.md)
+- [Documentação dos testes](docs/testes.md)
+- [Evidências dos testes](evidencias/)
